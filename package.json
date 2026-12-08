@@ -1,0 +1,25 @@
+{
+  "name": "cineva-group-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Situs company profile Cineva Group - komunitas open-source Software Development & Software Engineering.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "lucide-react": "^1.86.0",
+    "next": "14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.0"
+  }
+}
